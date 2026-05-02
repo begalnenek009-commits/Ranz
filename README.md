@@ -1,0 +1,2 @@
+# Ranz
+Belajar ransomwere
